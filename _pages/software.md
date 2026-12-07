@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: "Software & Tools"
-description: "Software by Ryoya Ando: LaTeX packages on CTAN (ltMermaid, ua-jecon), the overload macro package, and browser extensions."
+description: "Software by Ryoya Ando: LaTeX packages on CTAN (ua-jecon, ltMermaid), the overload and masyufont packages, and browser extensions."
 permalink: /software/
 redirect_from:
   - /latex/
@@ -9,24 +9,29 @@ redirect_from:
 
 {% include base_path %}
 
-## Browser Extensions
-- [Blur Focus / `chrome-extension-blur`](https://github.com/ryoya9826/chrome-extension-blur)
-  - A Chrome extension that applies a blur effect to specified elements on a webpage, which can be temporarily revealed on hover. Useful for hiding personal information during screen sharing or taking screenshots.
-
 ## LaTeX Packages
-These are the LaTeX packages I developed.
-
-### Macros
-- [overload / `overload.sty`](https://github.com/ryoya9826/overload), v2.0, last modified : 2026/11/25 (README in English and Japanese; documentation in Japanese)
-  - A LaTeX2e package that lets one command name dispatch on the number of arguments (0–9). Bodies are registered with `\newoverload`, `\renewoverload` and `\addoverload`. It works with pdfLaTeX, LuaLaTeX, XeLaTeX, pLaTeX and upLaTeX, and needs no other packages.
-  - v2.0 renames the package from `myoverload` and counts the following brace groups by lookahead, so the `\enddelim` terminator is now optional. Nested calls such as `\hoge{\hoge{a}{b}}{c}` work, and the commands are `\protected`, so they can be used in section titles and captions.
-
-- [ltMermaid / `mermaid.sty` and `ltmermaid.sty`](https://github.com/ryoya9826/ltMermaid) ([CTAN](https://ctan.org/pkg/ltmermaid)), v1.1, last modified : 2026/10/22 (README in English; documentation in English and Japanese)
-  - This repository provides two LaTeX packages to embed Mermaid diagrams: `mermaid` works with pdfLaTeX / XeLaTeX / upLaTeX / LuaLaTeX, while `ltmermaid` is a LuaLaTeX-native implementation. Both write diagram sources to disk, invoke the Mermaid CLI (`mmdc`) to render vector PDF files, and include the result with `\includegraphics`. `-shell-escape` and Mermaid CLI (`mmdc` or `npx -y @mermaid-js/mermaid-cli`) are required.
-  - v1.1 supports Mermaid CLI 12 and the `-output-directory` option, and skips re-rendering diagrams that have not changed.
+These are the LaTeX packages I developed. Version history is in each repository.
 
 ### BibTeX
-- [ua-jecon / `ua-jecon.bst` and `ua-jecon.sty`](https://github.com/ryoya9826/ua-jecon) ([CTAN](https://ctan.org/pkg/ua-jecon)), v0.7.2, last modified : 2026/11/25 (README in English and Japanese; documentation in Japanese)
-  - An extended version of [jecon.bst](https://github.com/ShiroTakeda/jecon-bst) (v6.2.1) by Shiro Takeda, a BibTeX style for economics that handles both Japanese and English references. upLaTeX or LuaLaTeX with upBibTeX is required for Japanese entries.
-  - It adds the fields `arxiv`, `etranslator` and `label`, appends a, b, ... to entries with the same author(s) and year, and writes amsrefs-like compressed labels (e.g. `[And26]`). The wrapper package `ua-jecon.sty` loads `natbib`, selects the style and defines `\acite` to print these labels. The name stands for upBibTeX + amsrefs.
-  - v0.7.2 builds the compressed labels character by character, so author names with accented letters such as `Ł` or `ś`, or with TeX accents such as `{\"o}`, give the correct first three letters. The comment at the top of the `.bbl` file now points to the latest `ua-jecon` on CTAN and GitHub.
+- [ua-jecon / `ua-jecon.bst` and `ua-jecon.sty`](https://github.com/ryoya9826/ua-jecon) ([CTAN](https://ctan.org/pkg/ua-jecon)), v0.7.3, last modified : 2026/12/01 (README in English and Japanese; documentation in Japanese)
+  - A BibTeX style for bibliographies that mix Japanese and English references, with amsrefs-like compressed labels such as `[And26]`. It extends [jecon.bst](https://github.com/ShiroTakeda/jecon-bst) by Shiro Takeda and adds the fields `arxiv`, `etranslator` and `label`. The package `ua-jecon.sty` loads `natbib` and defines `\acite` to print these labels.
+  - Japanese entries need upLaTeX or LuaLaTeX with upBibTeX.
+
+### Macros
+- [ltMermaid / `mermaid.sty` and `ltmermaid.sty`](https://github.com/ryoya9826/ltMermaid) ([CTAN](https://ctan.org/pkg/ltmermaid)), v1.2.1, last modified : 2026/12/04 (README in English; documentation in English and Japanese)
+  - Lets you write Mermaid diagrams directly in a LaTeX source. The diagrams are rendered by the Mermaid CLI (`mmdc`) and included as vector PDFs; unchanged diagrams are not rendered again.
+  - `mermaid` works with pdfLaTeX / XeLaTeX / upLaTeX / LuaLaTeX, and `ltmermaid` is for LuaLaTeX only. Both need `-shell-escape` and the Mermaid CLI, and run on Linux, macOS and Windows.
+
+- [overload / `overload.sty`](https://github.com/ryoya9826/overload), v2.0, last modified : 2026/11/25 (README in English and Japanese; documentation in Japanese)
+  - Lets one command name take a different definition for each number of arguments (0–9), e.g. `\hoge{a}` and `\hoge{a}{b}`. Bodies are registered with `\newoverload`, `\renewoverload` and `\addoverload`.
+  - Works with pdfLaTeX, LuaLaTeX, XeLaTeX, pLaTeX and upLaTeX, and needs no other packages.
+
+### Fonts
+- [masyufont / `masyufont.sty`](https://github.com/ryoya9826/masyufont), v0.2, last modified : 2026/11/26 (README and documentation in Japanese)
+  - Selects the Japanese, Latin and math fonts together by preset name, e.g. `\masyufont[xits]{IPA}`, so the same source gives the same fonts on LuaLaTeX and (u)pLaTeX. You can also register your own presets.
+  - Works with LuaLaTeX, pLaTeX and upLaTeX, and assumes a BXJS document class.
+
+## Browser Extensions
+- [Blur Focus / `chrome-extension-blur`](https://github.com/ryoya9826/chrome-extension-blur) (README in Japanese)
+  - A Chrome extension that blurs the elements you pick on a web page and shows them only while you hover over them. Useful for hiding personal information during screen sharing or in screenshots.
+  - Settings are saved per site, and nothing is sent outside the browser. The UI is in English and Japanese.
