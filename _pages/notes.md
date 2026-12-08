@@ -21,5 +21,3 @@ I do **NOT** guarantee the accuracy of these notes.
 - [ホモロジカル予想のおはなし](https://mathlog.info/articles/HIpHMIdclWbwy7uIR7m3), (Tale about homological conjecture) [Math Advent Calendar 2023](https://adventar.org/calendars/8530)用の記事です．
 ## Others 
 - [可換環論の基礎（未完）](/files/note/ring.pdf), (Basics on commutative ring theory, in Japanese) last modified: 2026/12/08 （誤植修正，参考文献の更新）
-- [ホモロジー代数いらずの Cohen–Macaulay 環の基礎](/files/note/CMwithoutHA.pdf), (Basics on Cohen-Macaulay rings without homology algebra, in Japanese) 
-last modified: 2021/05/14　ホモロジー代数を一切用いずにCM環が強鎖状(universally catenary)であることを証明することを１つの目標としたノートです．
