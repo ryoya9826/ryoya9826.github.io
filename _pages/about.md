@@ -30,4 +30,4 @@ E-mail: ryoya31026 [at] gmail.com ・ [CV](/cv/)
 - Mar 2026: Ph.D. from Tokyo University of Science
 
 ## Academic Service
-- Co-organizer, [慶應理科大オンラインセミナー](https://sites.google.com/view/keio-rikadai-online-seminar/)
+- Co-organizer, [慶應理科大オンラインセミナー](https://sites.google.com/view/keio-rikadai-online-seminar/), Mar 2022 – Mar 2023

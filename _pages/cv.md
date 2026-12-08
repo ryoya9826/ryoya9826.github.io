@@ -59,7 +59,7 @@ redirect_from:
 
 ## Academic Service
 
-* Co-organizer, [慶應理科大オンラインセミナー](https://sites.google.com/view/keio-rikadai-online-seminar/)
+* Co-organizer, [慶應理科大オンラインセミナー](https://sites.google.com/view/keio-rikadai-online-seminar/), Mar 2022 – Mar 2023
 
 ## Memberships
 
