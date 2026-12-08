@@ -13,8 +13,8 @@ redirect_from:
 These are the LaTeX packages I developed. Version history is in each repository.
 
 ### BibTeX
-- [ua-jecon / `ua-jecon.bst` and `ua-jecon.sty`](https://github.com/ryoya9826/ua-jecon) ([CTAN](https://ctan.org/pkg/ua-jecon)), v0.7.3, last modified : 2026/12/01 (README in English and Japanese; documentation in Japanese)
-  - A BibTeX style for bibliographies that mix Japanese and English references, with amsrefs-like compressed labels such as `[And26]`. It extends [jecon.bst](https://github.com/ShiroTakeda/jecon-bst) by Shiro Takeda and adds the fields `arxiv`, `etranslator` and `label`. The package `ua-jecon.sty` loads `natbib` and defines `\acite` to print these labels.
+- [ua-jecon / `ua-jecon.bst` and `ua-jecon.sty`](https://github.com/ryoya9826/ua-jecon) ([CTAN](https://ctan.org/pkg/ua-jecon)), v0.8.0, last modified : 2026/12/07 (README in English and Japanese; documentation in Japanese)
+  - A BibTeX style for bibliographies that mix Japanese and English references, with amsrefs-like compressed labels such as `[And26]`. It extends [jecon.bst](https://github.com/ShiroTakeda/jecon-bst) by Shiro Takeda and adds the fields `arxiv`, `etranslator` and `label`; it also reads the `sortname` and `langid` fields used by biblatex. The package `ua-jecon.sty` loads `natbib` and defines `\acite` to print these labels.
   - Japanese entries need upLaTeX or LuaLaTeX with upBibTeX.
 
 ### Macros
