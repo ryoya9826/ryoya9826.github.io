@@ -14,7 +14,7 @@ My research is on non-Noetherian commutative rings: I study how notions from the
 
 I also work on quantum education, as a sub-leader of the Human Resource Development WG at [Q-STAR](https://qstar.jp/en) and through the SIP3 and BRIDGE programs. I develop LaTeX packages such as [ua-jecon](https://ctan.org/pkg/ua-jecon) and [ltMermaid](https://ctan.org/pkg/ltmermaid) (see [Software & Tools](/software/)).
 
-E-mail: ryoya31026 [at] gmail.com ・ [CV](/cv/)
+E-mail: ryoya31026 [at] gmail.com, andou [at] ma.noda.tus.ac.jp ・ [CV](/cv/)
 
 ## Research Interests
 - Non-Noetherian rings (Cohen–Macaulay rings, torsion-free modules, semi-hereditary rings)
