@@ -8,28 +8,26 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am Ryoya ANDO (安藤 遼哉 in Japanese), a manager and data scientist at [Beyont Ltd.](https://beyont.jp/en/) (formerly SKILLUP NeXt, Ltd.). I received my PhD (Doctor of Science) from [Tokyo University of Science (TUS)](https://www.tus.ac.jp/en/fac/riko/math.html).
+I am Ryoya ANDO (安藤 遼哉), a mathematician working in commutative algebra and a manager and data scientist at [Beyont Ltd.](https://beyont.jp/en/) (formerly SKILLUP NeXt, Ltd.). I received my Ph.D. (Doctor of Science) from [Tokyo University of Science](https://www.tus.ac.jp/en/fac/riko/math.html) in March 2026.
 
-My research focuses on Commutative Algebra, especially non-Noetherian rings.
+My research is on non-Noetherian commutative rings: I study how notions from the Noetherian theory, such as Cohen–Macaulay rings, extend to rings without finiteness conditions, mainly with homological methods. See [Publications](/papers/) and [Talks](/talks/).
 
-This page is currently under construction! 
+I also work on quantum education, as a sub-leader of the Human Resource Development WG at [Q-STAR](https://qstar.jp/en) and through the SIP3 and BRIDGE programs. I develop LaTeX packages such as [ua-jecon](https://ctan.org/pkg/ua-jecon) and [ltMermaid](https://ctan.org/pkg/ltmermaid) (see [Software & Tools](/software/)).
 
-E-mail: ryoya31026 [at] gmail.com (~~andou [at] ma.noda.tus.ac.jp~~ Deprecated)
+E-mail: ryoya31026 [at] gmail.com ・ [CV](/cv/)
 
-For more information, see my [CV](https://ryoya9826.github.io/cv/).
-## Research Areas
-- Commutative Algebra (Commutative ring)
-- Homological Algebra
-- Algebraic Geometry
+## Research Interests
+- Non-Noetherian rings (Cohen–Macaulay rings, torsion-free modules, semi-hereditary rings)
+- Homological algebra and homological conjectures
+- Algebraic geometry
+- AI for mathematics
 
-## Interests
-- Non-Noetherian rings (Extending the theory of Noetherian rings to non-Noetherian settings)
-- Homological conjectures
-- Quantum information technology 
+## Recent
+- Nov 2026: Talk on [Cohomological Cohen–Macaulayness in Non-Noetherian Rings](/talks/2026-11-25/), 2026 International Workshop on Algebra at TUS-Noda
+- Oct 2026: Talk on [AI for Commutative Ring Theory without Finiteness Assumptions](/talks/2026-10-22/), The 3rd AI for Math
+- Aug 2026: New preprint, [Cohomological Cohen–Macaulayness in Non-Noetherian Rings](/preprints/ccmnonnoeth/)
+- 2026: [On torsion-free modules and semi-hereditary rings](/publications/torfreeandsemihere/) published in Tokyo J. Math.
+- Mar 2026: Ph.D. from Tokyo University of Science
 
-## Conference Activities
-
-I am a co-organizer of the following online seminar.
-
-[慶應理科大オンラインセミナー](https://sites.google.com/view/keio-rikadai-online-seminar/)
-
+## Academic Service
+- Co-organizer, [慶應理科大オンラインセミナー](https://sites.google.com/view/keio-rikadai-online-seminar/)
