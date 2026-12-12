@@ -12,7 +12,7 @@ I am Ryoya ANDO (安藤 遼哉), a mathematician working in commutative algebra 
 
 My research focuses on commutative algebra beyond the Noetherian setting, particularly homological algebra, Cohen–Macaulay theory, and the structure of rings and modules. I am interested in how classical results in commutative algebra extend when finiteness assumptions are removed, and in the role of set-theoretic principles in these results. I am also interested in the use of AI in mathematical research. See [Publications](/papers/) and [Talks](/talks/).
 
-My professional work focuses on quantum education and human resource development. I serve as a sub-leader of the Human Resource Development WG at [Q-STAR](https://qstar.jp/en) and contribute to the SIP3 and BRIDGE programs. I also develop LaTeX packages such as [ua-jecon](https://ctan.org/pkg/ua-jecon) and [ltMermaid](https://ctan.org/pkg/ltmermaid) (see [Software & Tools](/software/)).
+My professional work focuses on quantum education and human resource development. I serve as a sub-leader of the Human Resource Development WG at [Q-STAR](https://qstar.jp/en) and contribute to the SIP3 and BRIDGE programs. I also develop LaTeX packages such as [ua-jecon](https://ctan.org/pkg/ua-jecon) and [ltMermaid](https://ctan.org/pkg/ltmermaid) (see [Software & Tools](/software/)). 
 
 E-mail: ryoya31026 [at] gmail.com, andou [at] ma.noda.tus.ac.jp ・ [CV](/cv/)
 
