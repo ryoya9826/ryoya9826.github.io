@@ -22,4 +22,4 @@ I do **NOT** guarantee the accuracy of these notes.
 
 ## Others
 
-- [可換環論の基礎（未完）](/files/note/ring.pdf), (Basics on commutative ring theory, in Japanese) last modified: 2026/12/08 （誤植修正，参考文献の更新）
+- [可換環論の基礎（未完）](/files/note/ring.pdf), (Basics on commutative ring theory, in Japanese) last modified: 2026/12/12 （参考文献の追加・更新）
