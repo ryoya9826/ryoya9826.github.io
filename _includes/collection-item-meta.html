@@ -17,7 +17,7 @@
   {% elsif item.submitted %}
   (Submitted)
   {% endif %},
-  {{ item.date | default: "1900-01-01" | date: "%B %Y" }}.
+  {{ item.date | default: "1900-01-01" | date: "%B %Y" }}{% if item.revised %} (revised {{ item.revised | date: "%B %Y" }}){% endif %}.
   Link: <a href="https://arxiv.org/abs/{{ item.arxiv }}">arXiv:{{ item.arxiv }}</a>
 </p>
 {% elsif item.collection == 'books' %}
