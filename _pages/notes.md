@@ -19,6 +19,7 @@ I do **NOT** guarantee the accuracy of these notes.
 - [付値環をいっぱい作ろう！（オマケ：Hartshorneの演習問題の小咄）](https://mathlog.info/articles/2883), (Let's make lots of valuation rings!) [Math Advent Calender 2021](https://adventar.org/calendars/6146)用の記事です．
 - [素イデアル定理と選択公理](https://mathlog.info/articles/3777), (The Prime Ideal Theorem and the Axiom of Choice) [Math Advent Calender 2022](https://adventar.org/calendars/7662)用の記事です．
 - [ホモロジカル予想のおはなし](https://mathlog.info/articles/HIpHMIdclWbwy7uIR7m3), (Tale about homological conjecture) [Math Advent Calendar 2023](https://adventar.org/calendars/8530)用の記事です．
+- [Serre の定理のホモロジカルでない証明の紹介](https://mathlog.info/articles/1CBSGc8V4kXEIXL2M8WG), (A non-homological proof of Serre's theorem on regular local rings) [Mathematical Logic Advent Calendar 2026](https://adventar.org/calendars/12859)用の記事です．
 
 ## Others
 
