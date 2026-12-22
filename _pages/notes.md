@@ -32,4 +32,4 @@ These notes are mostly in Japanese. I do not guarantee their accuracy.
 ## Other Notes
 
 - [可換環論の基礎（未完）](/files/note/ring.pdf) (Basics of commutative ring theory; unfinished)<br>
-  <small>last modified: 2026/12/12</small>
+  <small>last modified: 2026/12/22</small>
